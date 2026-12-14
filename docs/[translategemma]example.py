@@ -23,7 +23,7 @@ Original file is located at
 
 Simon Liu
 
-APMIC MLOps工程師 x Google人工智慧開發者專家 (GDE)
+Google 人工智慧開發者專家 (GDE), Cloud AI
 
 一位人工智慧解決方案領域的技術愛好者，專注於協助企業實施生成式人工智慧 (GAI)、MLOps和大型語言模型 (LLM) 技術，以推動數位轉型和實際技術應用。
 
@@ -31,7 +31,6 @@ APMIC MLOps工程師 x Google人工智慧開發者專家 (GDE)
 
 相關連結：
 
-- APMIC官方網址：https://www.apmic.ai/
 - 個人社群媒體連結：https://simonliuyuwei.my.canva.site/link-in-bio
 
 # TranslateGemma
